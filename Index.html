@@ -1,0 +1,269 @@
+<!DOCTYPE html><!-- IMPORTANTE: este arquivo PRECISA se chamar index.html e este DOCTYPE precisa ser a PRIMEIRA linha --><html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>para alguém especial</title>
+  <style>
+    body {
+      font-family: 'Georgia', serif;
+      background: radial-gradient(circle at top, #1a1a1a, #0b0b0b);
+      color:#fff;
+      margin:0;
+      padding:0;
+      line-height:1.9;
+      overflow-x:hidden;
+    }/* Corações caindo */
+.heart {
+  position: fixed;
+  top: -10px;
+  color: #ff4d6d;
+  font-size: 18px;
+  animation: fall linear forwards;
+  opacity: 0.8;
+  z-index: 0;
+}
+@keyframes fall {
+  to {
+    transform: translateY(110vh);
+    opacity: 0;
+  }
+}
+
+header {
+  padding:70px 20px 60px;
+  text-align:center;
+  background:linear-gradient(180deg, #1c1c1c, #0b0b0b);
+  position:relative;
+  z-index:1;
+}
+header h1 {
+  font-size:44px;
+  margin-bottom:12px;
+}
+header p {
+  font-size:18px;
+  opacity:0.85;
+}
+
+main {
+  max-width:760px;
+  margin: auto;
+  padding: 0 18px;
+  position:relative;
+  z-index:1;
+}
+
+section {
+  padding:60px 0;
+}
+
+.capitulo h2 {
+  font-size:30px;
+  margin-bottom:28px;
+  border-left:4px solid #ff4d6d;
+  padding-left:14px;
+}
+
+.poema {
+  font-size:21px;
+  font-style:italic;
+  white-space:pre-line;
+  background:rgba(255,255,255,0.04);
+  padding:32px;
+  border-radius:14px;
+  box-shadow:0 0 30px rgba(0,0,0,0.7);
+}
+
+.texto-longo {
+  font-size:19px;
+  white-space:pre-line;
+  background:rgba(255,255,255,0.03);
+  padding:30px;
+  border-radius:14px;
+  margin-top:40px;
+  box-shadow:0 0 25px rgba(0,0,0,0.6);
+}
+
+.carrossel img {
+  width:100%;
+  display:none;
+  border-radius:18px;
+  box-shadow:0 0 30px rgba(0,0,0,0.8);
+}
+.carrossel img.ativo { display:block; }
+
+.acao {
+  text-align:center;
+  padding:70px 0 40px;
+}
+button {
+  padding:18px 36px;
+  font-size:20px;
+  cursor:pointer;
+  background:#ff4d6d;
+  color:#fff;
+  border:none;
+  border-radius:40px;
+  box-shadow:0 0 20px rgba(255,77,109,0.4);
+}
+
+#amor {
+  display:none;
+  font-size:40px;
+  margin-top:45px;
+  animation: aparecer 1.6s ease;
+}
+
+@keyframes aparecer {
+  from { opacity:0; transform:scale(0.85); }
+  to { opacity:1; transform:scale(1); }
+}
+
+footer {
+  text-align:center;
+  padding:50px 20px 60px;
+  font-size:14px;
+  opacity:0.65;
+}
+
+  </style>
+</head>
+<body><header>
+  <h1>Diário de um menino apaixonado</h1>
+  <p>pequeno blog sobre amar sem economizar sentimento</p>
+</header><main><section class="capitulo">
+  <h2>Capítulo I — Quando ela chega</h2>
+  <div class="poema">
+Ela chega quieta, meio tímida,
+mas quando fala… já era.
+Brincalhona no momento errado,
+dona oficial das piadas sem graça
+(e eu, hater número um, com orgulho).
+Cabelo meio ruivo,
+cor de pôr do sol que não decide se fica ou vai,
+igual ela quando finge calma
+mas já tá estressada por dentro
+— linda até brava, injustiça isso.
+Gentil nos detalhes,
+bonita sem esforço,
+dessas que não precisam provar nada
+porque só existindo já roubam a cena.
+Eu reclamo, implico, faço drama,
+finjo que não ligo pras piadas ruins,
+mas no fundo sei:
+ser hater dela é só meu jeito torto
+de amar alguém que é tudo isso
+sem nem tentar.
+  </div>
+</section><section class="capitulo">
+  <h2>Capítulo II — Ela é arte</h2>
+  <div class="texto-longo">
+Ela anda como quem saiu de Stranger Things,
+misteriosa, intensa,
+parece que carrega um mundo secreto nos olhos
+— desses que a gente quer desvendar episódio por episódio.
+No fone, Stray Kids no volume certo,
+coração acelerado no refrão,
+caótica do jeito certo,
+do tipo que entende que ser diferente
+é exatamente o poder.
+Ela não tenta parecer ninguém,
+mas juro…
+tem dias que ela parece ter escapado
+de um MV de k-pop,
+com aquele olhar que lembra uma cantora famosa,
+dessas que brilham sem pedir permissão,
+mistura de delicadeza e atitude.
+É tímida até perder a timidez,
+ri alto, ri de tudo,
+me provoca, me morde,
+me estressa
+(e eu reclamo, claro,
+hater número um em tempo integral).
+Mas no meio do caos,
+ela cuida, se importa,
+ama do jeito dela
+— imperfeito, intenso, real.
+Se o mundo fosse série,
+ela seria minha temporada favorita.
+Se fosse música,
+seria aquela que eu coloco no repeat
+sem nunca enjoar.
+E se alguém perguntar quem ela é,
+eu respondo simples:
+ela é arte,
+com trilha sonora em k-pop
+e um coração que, sem perceber,
+virou meu lar.
+  </div>
+</section><section class="capitulo">
+  <h2>Galeria — Momentos que ficam</h2>
+  <div class="carrossel" id="carrossel">
+    <img src="img/foto1.jpg" class="ativo" />
+    <img src="img/foto2.jpg" />
+    <img src="img/foto3.jpg" />
+    <img src="img/foto4.jpg" />
+    <img src="img/foto5.jpg" />
+  </div>
+</section><section class="capitulo">
+  <h2>Capítulo Final — Promessa</h2>
+  <div class="texto-longo">
+Em maio de 2025 eu não fazia ideia de que conheceria alguém que se tornaria tão importante pra mim.
+Eu não acredito em acaso. Acredito que tudo na vida acontece com propósito, no tempo certo, do jeito certo — e você é prova disso.
+Eu não sei até onde vamos ficar juntos, nem por quanto tempo a vida vai permitir, mas sei de uma coisa: enquanto estivermos juntos, eu vou estar do teu lado. Vou te apoiar estando perto ou longe, junto ou separado, porque torcer por você nunca vai depender da situação.
+Espero, de verdade, que tudo aquilo que planejamos e tudo o que já falamos um dia se conclua.
+E mais do que isso, eu quero que na sua vida a ordem seja clara:
+Deus em primeiro lugar,
+seus pais,
+seus sonhos,
+você,
+e eu em último.
+Porque eu jamais quero ser um motivo pra você deixar de ir atrás de algo que te faz crescer.
+Você é estudiosa, atenciosa… e eu lembro bem das vezes em que você deixou de estudar pra prova só pra ficar ali, conversando comigo. Lembro do seu jeitinho tímido no começo, da insegurança pra me abraçar, pra me beijar — e saiba que esses são alguns dos detalhes mais bonitos que eu vejo em você.
+Você tem um jeito único e especial de ser. Ri de tudo, ri alto, me morde, demonstra carinho da sua própria forma. E é exatamente isso que te faz ser você. Só não deixe nunca de demonstrar seu amor por mim, porque eu sinto, valorizo e guardo cada gesto.
+Eu te amo muito.
+E do fundo do coração, espero que a gente continue junto até ficarmos velhinhos, cheios de histórias pra contar.
+Feliz Natal, meu amor. 🎄❤️
+Ah… e sim, sua aliança tá chegando.
+  </div>
+</section><section class="acao">
+  <button id="btnAmor">Clica aqui</button>
+  <div id="amor">EU TE AMO, AMOR ❤️</div>
+</section></main><footer>
+  escrito com verdade, sem prazo de validade.
+</footer><script>
+  console.log('[INIT] Diário carregado');
+
+  // Botão amor
+  const btnAmor = document.getElementById('btnAmor');
+  const amor = document.getElementById('amor');
+
+  btnAmor.addEventListener('click', () => {
+    console.log('[CLICK] Amor declarado');
+    amor.style.display = 'block';
+  });
+
+  // Carrossel
+  const imagens = document.querySelectorAll('#carrossel img');
+  let index = 0;
+  console.log('[CARROSSEL] imagens:', imagens.length);
+
+  setInterval(() => {
+    imagens[index].classList.remove('ativo');
+    index = (index + 1) % imagens.length;
+    imagens[index].classList.add('ativo');
+  }, 3200);
+
+  // Corações caindo
+  setInterval(() => {
+    const heart = document.createElement('div');
+    heart.className = 'heart';
+    heart.innerHTML = '❤️';
+    heart.style.left = Math.random() * 100 + 'vw';
+    heart.style.animationDuration = (3 + Math.random() * 3) + 's';
+    document.body.appendChild(heart);
+
+    setTimeout(() => heart.remove(), 6000);
+  }, 400);
+</script></body>
+</html>
